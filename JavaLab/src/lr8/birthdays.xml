@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<birthdays>
+    <birthday>
+        <name>Анна Петрова</name>
+        <date>15.05</date>
+        <year>1998</year>
+    </birthday>
+    <birthday>
+        <name>Иван Сидоров</name>
+        <date>23.11</date>
+        <year>1995</year>
+    </birthday>
+    <birthday>
+        <name>Мария Иванова</name>
+        <date>15.05</date>
+        <year>2000</year>
+    </birthday>
+</birthdays>
